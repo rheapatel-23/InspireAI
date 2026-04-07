@@ -1,0 +1,141 @@
+
+--- Page 1 ---
+Team Name (Registered on Devfolio):                                                              Theme:       SMART EDUCATION
+University/Institute name:  SAI VIDYA INSTITUTE OF TECHNOLOGY          City/state:   BENGALURU/KARNATAKA
+Problem Statement Title:
+InspireAI: Inclusive AI Learning Hub
+TEAM –
+1.
+KANALA SUKRITHI REDDY
+2.
+RHEA PATEL
+3.
+SAMANVI KIRAN
+4.
+SUPRIYA S
+--- Page 2 ---
+InspireAI:
+Inclusive AI
+Learning Hub
+InspireAI is an AI-powered platform designed to make learning
+accessible and inclusive for all students, particularly those with
+neurodiversity, disabilities, and diverse learning needs.
+--- Page 3 ---
+Introduction
+1
+Objective
+To introduce InspireAI, an
+AI-powered platform
+designed to make learning
+accessible and inclusive
+for all students.
+2
+Vision
+Empowering every student,
+regardless of their
+background or challenges,
+by providing personalized,
+engaging, and accessible
+learning experiences.
+3
+Core Features
+AIPowered Personalization, Advanced Accessibility Tools,
+Gamified Learning Modules, Real-Time Emotional and
+Engagement Feedback.
+--- Page 4 ---
+Real-World Problems & the Need for
+Inclusive Education
+Challenges in
+Education
+Over 240 million children globally live with disabilities,
+many struggling to access quality, inclusive education.
+Neurodiverse students ADHD, autism) often face learning
+environments that don't cater to their unique needs.
+Limited access to assistive technologies, such as sign
+language recognition, text-to-speech, and customizable
+interfaces.
+How InspireAI Tackles These
+Challenges
+By integrating AI-based personalization, accessibility tools,
+and gamified learning, InspireAI is designed to address the
+specific learning barriers faced by neurodiverse and
+specially-abled students.
+--- Page 5 ---
+Proposed Solution -
+InspireAI Features
+1
+AI-Powered
+Personalization
+Dynamic, AI-driven learning paths that adjust in real-time to
+the student's pace, progress, and emotional state.
+2
+Advanced Accessibility
+Tools
+Text-to-Speech TTS, Sign Language Translation,
+Customizable Visual Settings, Real-Time Subtitles.
+3
+Gamiﬁed Learning
+Modules
+Interactive Learning Games, Rewards and Points System,
+Short Learning Sessions.
+--- Page 6 ---
+How It Works – Real-World Impact for
+Specially-Abled Students
+Students with Autism
+Structure and Predictability,
+Interactive Games, Customized
+Learning Paths.
+Students with ADHD
+Frequent Rewards and Breaks,
+Focus Timer, Motivational
+Feedback.
+Visually Impaired
+Students
+Text-to-Speech TTS, Braille &
+Tactile Feedback.
+--- Page 7 ---
+Technical Approach
+Frontend Development
+HTML, CSS, JavaScript
+AI and Machine Learning
+Python, TensorFlow, PyTorch
+Speech Synthesis
+Web Speech API
+Sign Language Recognition
+TensorFlow.js, OpenCV
+Gamified Framework
+Phaser.js, Unity
+Backend
+Node.js, Express.js
+--- Page 8 ---
+Feasibility and
+Impact
+Technical Feasibility
+The technologies used in InspireAI AI, TTS,
+gamification) are based on well-established frameworks.
+Economic Feasibility
+Using open-source technologies like TensorFlow, Phaser.
+js, and Web Speech API helps minimize costs.
+Scalability
+The platform can easily scale by adding more
+educational modules, more languages, and greater
+support for different learning needs.
+--- Page 9 ---
+Beneﬁts of the
+Solution
+Social Impact
+Inclusive Education, Accessibility for All.
+Economic Impact
+Cost-Efficiency, Improved Learning Outcomes.
+Environmental
+Impact
+Digital-First Approach, Reduces the need for physical textbooks and materials.
+--- Page 10 ---
+Conclusion
+InspireAI is a cutting-edge platform that uses AI to deliver personalized,
+inclusive, and engaging learning experiences for all students, with a
+special focus on neurodiverse and specially-abled learners.
+--- Page 11 ---
+Q&A
+Open the floor for questions, comments, and feedback from the
+audience.

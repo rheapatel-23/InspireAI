@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+:root {
+  /* Core Colors - Professional & Inviting */
+  --background: #ffffff;
+  --foreground: #1f2937;
+  --primary: #4f46e5;
+  --primary-foreground: #ffffff;
+  --secondary: #f3f4f6;
+  --accent: #8b5cf6;
+
+  /* Accessibility Tokens - Default */
+  --font-size-base: 16px;
+  --line-height-base: 1.5;
+  --letter-spacing: normal;
+  --contrast-ratio: 1;
+
+  /* Premium Glassmorphism */
+  --glass-bg: rgba(255, 255, 255, 0.7);
+  --glass-border: rgba(255, 255, 255, 0.3);
+  --glass-blur: 12px;
+}
+
+[data-contrast="high"] {
+  --background: #000000;
+  --foreground: #ffffff;
+  --primary: #ffff00;
+  --primary-foreground: #000000;
+  --secondary: #333333;
+  --accent: #00ffff;
+  --glass-bg: rgba(0, 0, 0, 0.9);
+  --glass-border: #ffffff;
+}
+
+[data-font="dyslexic"] {
+  --font-sans: 'OpenDyslexic', 'Comic Sans MS', sans-serif;
+  --line-height-base: 1.8;
+  --letter-spacing: 0.05em;
+}
+
+[data-size="large"] {
+  --font-size-base: 20px;
+}
+
+[data-size="xlarge"] {
+  --font-size-base: 24px;
+}
+
+@theme {
+  --color-primary: var(--primary);
+  --color-secondary: var(--secondary);
+  --color-accent: var(--accent);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+}
+
+@layer base {
+  html {
+    font-size: var(--font-size-base);
+    line-height: var(--line-height-base);
+    letter-spacing: var(--letter-spacing);
+  }
+
+  body {
+    background: var(--background);
+    color: var(--foreground);
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+
+  button,
+  [role="button"],
+  select,
+  a,
+  input[type="button"],
+  input[type="submit"],
+  input[type="reset"] {
+    cursor: pointer !important;
+  }
+}
+
+@layer components {
+  .glass {
+    background: var(--glass-bg);
+    backdrop-filter: blur(var(--glass-blur));
+    border: 1px solid var(--glass-border);
+    border-radius: 1rem;
+  }
+
+  .premium-gradient {
+    background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
+  }
+}

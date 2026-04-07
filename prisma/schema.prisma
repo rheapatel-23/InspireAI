@@ -1,0 +1,64 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Looking for ways to speed up your queries, or scale easily with your serverless or edge functions?
+// Try Prisma Accelerate: https://pris.ly/cli/accelerate-init
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+model User {
+  id                   String                 @id @default(cuid())
+  email                String                 @unique
+  name                 String?
+  requirement          LearningRequirement    @default(GENERAL)
+  accessibilityProfile AccessibilityProfile?
+  progress             Progress[]
+  createdAt            DateTime               @default(now())
+  updatedAt            DateTime               @updatedAt
+}
+
+model AccessibilityProfile {
+  id            String  @id @default(cuid())
+  userId        String  @unique
+  user          User    @relation(fields: [userId], references: [id])
+  fontSize      String  @default("medium") // small, medium, large, xlarge
+  contrast      String  @default("normal") // normal, high, ultra
+  dyslexicFont  Boolean @default(false)
+  reduceMotion  Boolean @default(false)
+  ttsEnabled    Boolean @default(true)
+}
+
+model Module {
+  id          String     @id @default(cuid())
+  title       String
+  description String
+  type        String     // game, lesson, video
+  difficulty  Float      @default(1.0)
+  progress    Progress[]
+}
+
+model Progress {
+  id              String   @id @default(cuid())
+  userId          String
+  moduleId        String
+  user            User     @relation(fields: [userId], references: [id])
+  module          Module   @relation(fields: [moduleId], references: [id])
+  completionRate  Float    @default(0)
+  score           Int      @default(0)
+  engagementScore Float    @default(0)
+  lastSession     DateTime @default(now())
+}
+
+enum LearningRequirement {
+  NEURODIVERSE_ADHD
+  NEURODIVERSE_AUTISM
+  VISUALLY_IMPAIRED
+  HEARING_IMPAIRED
+  GENERAL
+}
